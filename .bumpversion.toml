@@ -1,0 +1,12 @@
+[tool.bumpversion]
+current_version = "1.0.0"
+commit = true
+tag = true
+tag_name = "v{new_version}"
+message = "chore: bump version {current_version} → {new_version}"
+
+# Synchronizacja wersji w plikach AssemblyInfo.cs (format 4-częściowy: x.y.z.0)
+[[tool.bumpversion.files]]
+glob = "**/Properties/AssemblyInfo.cs"
+search = 'Version("{current_version}.0")'
+replace = 'Version("{new_version}.0")'
